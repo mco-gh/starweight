@@ -1,5 +1,7 @@
 # Firefox Add-ons Listing — Starweight
 
+Live at https://addons.mozilla.org/firefox/addon/starweight/
+
 > Last Updated: 2026-12-11
 
 Everything to paste into [addons.mozilla.org](https://addons.mozilla.org/developers/)
@@ -118,4 +120,4 @@ On the add-on's **Edit Product Page → Images**:
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
 | 0.5.2 | 2026-12-11 | Fix: "Best match" missed titles when Amazon put a label right before them | Draft |
-| 0.5.1 | 2026-12-11 | First Firefox submission; page scans use content.fetch in Firefox | Submitted 2026-12-11 |
+| 0.5.1 | 2026-12-11 | First Firefox submission; page scans use content.fetch in Firefox | Published by 2026-12-14 |

@@ -114,7 +114,7 @@ main > section { padding-inline: 20px; }
 .install { max-inline-size: 860px; }
 .install-intro { margin: 0 0 18px; color: var(--muted); }
 .notice { margin: 0 0 18px; padding: 14px 18px; border-radius: 10px; background: light-dark(#fff6e0, #3a2e10); color: light-dark(#6b4a00, #ffd98a); font-weight: 600; }
-.store-cta { margin: 0 0 14px; }
+.store-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 14px; }
 .btn-large { min-block-size: 56px; padding: 0 28px; font-size: 1.1rem; }
 .install .fine { margin: 0 0 10px; color: var(--muted); }
 .manual { margin: 24px 0 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }

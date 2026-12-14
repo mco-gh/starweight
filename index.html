@@ -31,10 +31,11 @@
       <h1>Find the <em>best-reviewed</em> product in any Amazon search</h1>
       <p class="lede">Starweight is a free browser extension that re-ranks Amazon's search results by how well-reviewed each product really is, so a thousand happy buyers count for more than three.</p>
       <p class="hero-actions">
-        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/starweight/mmmadkbihgnhpnfcoalnlbfcnpdamnid">Add to Chrome, free</a>
+        <a class="btn btn-primary" data-store="chrome" href="https://chromewebstore.google.com/detail/starweight/mmmadkbihgnhpnfcoalnlbfcnpdamnid">Add to Chrome, free</a>
+        <a class="btn btn-primary" data-store="firefox" href="https://addons.mozilla.org/firefox/addon/starweight/">Add to Firefox, free</a>
         <a class="btn btn-secondary" href="#demo">Try the demo</a>
       </p>
-      <p class="fine">For Chrome, Edge, Brave and other Chromium browsers on a computer. Works on amazon.com and amazon.co.uk.</p>
+      <p class="fine">On a computer, in Chrome, Firefox, Edge, Brave and other Chromium browsers. Works on amazon.com and amazon.co.uk.</p>
     </section>
 
     <section class="demo-section" id="demo" aria-labelledby="demo-title">
@@ -87,14 +88,17 @@
 
     <section class="install" id="install" aria-labelledby="install-title">
       <h2 id="install-title">Install Starweight</h2>
-      <p class="install-intro">Starweight is in the Chrome Web Store. Click the button, then <strong>Add to Chrome</strong>, and it updates itself from then on.</p>
+      <p class="install-intro">Starweight is in the Chrome Web Store and on Firefox Add-ons. Click the button for your browser, then <strong>Add to Chrome</strong> or <strong>Add to Firefox</strong>, and it updates itself from then on.</p>
       <p class="notice" id="install-notice" hidden></p>
-      <p class="store-cta"><a class="btn btn-primary btn-large" id="store-link" href="https://chromewebstore.google.com/detail/starweight/mmmadkbihgnhpnfcoalnlbfcnpdamnid">Get Starweight from the Chrome Web Store</a></p>
+      <p class="store-cta">
+        <a class="btn btn-primary btn-large" id="store-link" data-store="chrome" href="https://chromewebstore.google.com/detail/starweight/mmmadkbihgnhpnfcoalnlbfcnpdamnid">Get it from the Chrome Web Store</a>
+        <a class="btn btn-primary btn-large" data-store="firefox" href="https://addons.mozilla.org/firefox/addon/starweight/">Get it from Firefox Add-ons</a>
+      </p>
       <p class="fine" id="store-note">Using Edge, Brave, Arc or Opera? The same store works: in Edge, click <strong>Allow extensions from other stores</strong> when it asks.</p>
       <p class="fine">Then search on <a href="https://www.amazon.com/">amazon.com</a> or <a href="https://www.amazon.co.uk/">amazon.co.uk</a>. The Starweight bar appears above the results, already sorted by best reviewed.</p>
 
       <details class="manual" id="manual">
-        <summary>Install it manually instead</summary>
+        <summary>Install it manually instead (Chrome and other Chromium browsers)</summary>
         <p>If you'd rather not use the store, you can add Starweight from a folder on your computer with your browser's developer mode. It takes about a minute, but it won't update itself.</p>
       <ol class="steps">
         <li>
@@ -159,23 +163,23 @@
         </details>
         <details>
           <summary>How do I update Starweight?</summary>
-          <p>If you installed it from the Chrome Web Store, you don't need to: it updates itself. If you installed it manually, download the new <code>starweight.zip</code>, unzip it, and replace the files in your <code>starweight</code> folder with the new ones. Then open the extensions page and click the reload arrow (↻) on Starweight.</p>
+          <p>If you installed it from the Chrome Web Store or Firefox Add-ons, you don't need to: it updates itself. If you installed it manually, download the new <code>starweight.zip</code>, unzip it, and replace the files in your <code>starweight</code> folder with the new ones. Then open the extensions page and click the reload arrow (↻) on Starweight.</p>
         </details>
         <details>
           <summary>How do I remove it?</summary>
-          <p>Right-click the Starweight icon in your browser's toolbar (or find it under the puzzle-piece icon) and choose <strong>Remove from Chrome</strong>. If you installed it manually, also delete the <code>starweight</code> folder, and you can turn Developer mode back off.</p>
+          <p>Right-click the Starweight icon in your browser's toolbar (or find it under the puzzle-piece icon) and choose <strong>Remove from Chrome</strong> (in Firefox, <strong>Remove Extension</strong>). If you installed it manually, also delete the <code>starweight</code> folder, and you can turn Developer mode back off.</p>
         </details>
         <details>
           <summary>Is it safe?</summary>
-          <p>Yes. Google reviewed it before publishing it in the Chrome Web Store, and it asks for very little: it only runs on Amazon search pages, and its one other permission saves your sort choice. Its source code is <a href="https://github.com/mco-gh/starweight">on GitHub</a> for anyone to read.</p>
+          <p>Yes. Google and Mozilla each reviewed it before publishing it in their stores, and it asks for very little: it only runs on Amazon search pages, and its one other permission saves your sort choice. Its source code is <a href="https://github.com/mco-gh/starweight">on GitHub</a> for anyone to read.</p>
         </details>
         <details>
           <summary>I searched for a specific book, but it wasn't first. Why?</summary>
           <p>Starweight ranks by how well-reviewed things are, so a newer book with fewer ratings can sink below older ones. Since version 0.5.0, if Amazon's top result matches every word of your search and few other results do, Starweight keeps it first and labels it “Best match”. If what you want still isn't at the top, click <strong>Amazon's order</strong>.</p>
         </details>
         <details>
-          <summary>Does it work in Safari or Firefox, or on my phone?</summary>
-          <p>Not yet. It works in desktop Chrome, Edge, Brave, Arc, Opera and other browsers built on Chromium. Phone browsers don't support extensions like this one.</p>
+          <summary>Does it work in Firefox, Safari, or on my phone?</summary>
+          <p>Firefox, yes: get it from <a href="https://addons.mozilla.org/firefox/addon/starweight/">Firefox Add-ons</a> (it needs Firefox 140 or later on a computer). It also works in desktop Chrome, Edge, Brave, Arc, Opera and other browsers built on Chromium. Safari and phone browsers aren't supported yet.</p>
         </details>
         <details>
           <summary>Which Amazon sites does it work on?</summary>

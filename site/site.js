@@ -74,8 +74,8 @@
 }
 
 // Install steps for this browser: the extensions page address differs, Edge
-// puts Developer mode in its sidebar, and phones and non-Chromium browsers
-// can't install it at all.
+// puts Developer mode in its sidebar, Firefox gets its own store first, and
+// phones and other browsers can't install it at all.
 {
   const ua = navigator.userAgent;
   const mobile = navigator.userAgentData?.mobile ?? /Android|iPhone|iPad|Mobile/i.test(ua);
@@ -93,12 +93,24 @@
     url.textContent = 'opera://extensions';
   }
 
+  // Put this browser's store first and make the other store's button secondary.
+  const firefox = /Firefox\//.test(ua) && !chromium;
+  const mine = firefox ? 'firefox' : 'chrome';
+  for (const link of document.querySelectorAll('a[data-store]')) {
+    if (link.dataset.store === mine) {
+      link.parentElement.prepend(link);
+    } else {
+      link.classList.replace('btn-primary', 'btn-secondary');
+    }
+  }
+  if (firefox) document.getElementById('store-note').hidden = true;
+
   if (mobile) {
     notice.textContent = "Starweight is for desktop browsers. Phones don't support extensions like it, so open this page on your computer to install it.";
     notice.hidden = false;
-  } else if (!chromium) {
+  } else if (!chromium && !firefox) {
     notice.textContent =
-      "Starweight works in Chrome, Edge, Brave, Arc, Opera and other Chromium browsers. It doesn't run in this browser yet, so open this page in one of those to install it.";
+      "Starweight works in Chrome, Firefox, Edge, Brave, Arc, Opera and other Chromium browsers. It doesn't run in this browser yet, so open this page in one of those to install it.";
     notice.hidden = false;
   }
 }
