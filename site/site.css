@@ -43,6 +43,11 @@ main > section { padding-inline: 20px; }
 .credit a:hover { text-decoration: underline; }
 .apps-link { display: block; inline-size: fit-content; margin-block-start: 0.15rem; white-space: nowrap; }
 .apps-link svg { display: inline; inline-size: 1.05em; block-size: 1.05em; margin-inline-end: 0.25em; vertical-align: -0.18em; fill: none; stroke: currentColor; stroke-width: 2.2; }
+.header-actions { display: flex; align-items: center; gap: 10px; }
+.icon-btn { display: grid; place-items: center; flex: none; inline-size: 44px; block-size: 44px; border-radius: 50%; color: var(--text); transition: background-color 0.15s; }
+.icon-btn:hover { background: var(--sunken); color: var(--text); }
+.icon-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.icon-btn .gh { inline-size: 24px; block-size: 24px; fill: currentColor; }
 
 /* Buttons. */
 .btn { display: inline-flex; align-items: center; justify-content: center; min-block-size: 48px; padding: 0 22px; border: 2px solid var(--accent); border-radius: 10px; font-weight: 700; text-decoration: none; transition: background-color 0.15s, color 0.15s, border-color 0.15s; }
